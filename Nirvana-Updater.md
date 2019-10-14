@@ -1,7 +1,3 @@
-|                                                              |                 |
-| ------------------------------------------------------------ | --------------- |
-| ![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/10000201000005DC000002BA26E48F2CBFCCB732.png) | ## **Nirvana Updater** |
-
 In order to update the Nirvana to the latest Flysky Firmware please
 download and run the NV14 Updater from the flyksky github
 [*https://github.com/open-flysky/NV14-updater/releases*](https://github.com/open-flysky/NV14-updater/releases)
