@@ -1,7 +1,3 @@
-|                                                              |                                |
-| ------------------------------------------------------------ | ------------------------------ |
-| ![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/10000201000005DC000002BA26E48F2CBFCCB732.png) | Nirvana Betaflight LUA Scripts |
-
 To access the LUA Scripts for Betaflight you have to be on the latest
 Flysky NV14 firmware and have already downloaded and installed the
 SDcard contents.
