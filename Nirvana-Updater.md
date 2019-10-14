@@ -1,4 +1,6 @@
- # Nirvana Updater 
+|                                                              |                 |
+| ------------------------------------------------------------ | --------------- |
+| ![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/10000201000005DC000002BA26E48F2CBFCCB732.png) | Nirvana Updater |
 
 In order to update the Nirvana to the latest Flysky Firmware please
 download and run the NV14 Updater from the flyksky github
@@ -19,14 +21,14 @@ Unzip and run the NV14-updater.exe and a window will pop up. Windows
 User account control, might ask you for permission to run the file.
 Proceed by clicking yes.
 
-![](Pictures/100002010000021C00000187B19EFB3974B4E6B9.png)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/100002010000021C00000187B19EFB3974B4E6B9.png)
 
 Click on the drop down indicated as ---SELECT--- to choose the firmware.
 
 You can either download the firmware and flash it manually or flash it
 within the updater.
 
-![](Pictures/10000000000002120000018637B701A918806A4A.jpg)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/10000000000002120000018637B701A918806A4A.jpg)
 
 If you are sure that you have your SDcard contents backed up. Select
 Flash (latest firmware by date) and click on the blue “Download
@@ -35,7 +37,7 @@ firmware” button. Then click on “Start Update”
 At this moment you will see this screen below. The NV14 Updater is now
 waiting for the Nirvana to be put into DFU mode.
 
-![](Pictures/1000020100000215000001861FA6CF235ACD7213.png)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/1000020100000215000001861FA6CF235ACD7213.png)
 
 Turn off the Nirvana and plug in the micro usb from the device to the
 computer.
@@ -45,7 +47,7 @@ to gain access to the DFU button; which is located inside the hole on
 the top. (Be careful not to insert anything into the bottom hole. It
 will damage the Nirvana)
 
-![](Pictures/1000000000000111000001519E24CE48A1726007.png)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/1000000000000111000001519E24CE48A1726007.png)
 
 Insert a small driver or toothpick into the top hole while pressing and
 holding the two power buttons on the front. 
@@ -65,7 +67,7 @@ Go back to the updater and select the “Download SD Card image” and click
 Save it on the desktop or somewhere that is easily accessible. Right
 click on the file to extract. 
 
-![](Pictures/10000201000002140000018577FFC610EC7EA25D.png)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/10000201000002140000018577FFC610EC7EA25D.png)
 
 Connect the Nirvana to the computer via USB and turn it on. Tap storage
 to gain access to the SDcard.
@@ -74,7 +76,7 @@ For a fresh install of the SDcard delete the contents on the Nirvana,
 highlight, copy and paste the contents from the unzipped files to the
 Nirvana
 
-![](Pictures/10000201000002790000016414276F1E2F86EFFC.png)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/10000201000002790000016414276F1E2F86EFFC.png)
 
 If you have models or sounds that you have previously added feel free to
 copy those over. If you are coming from a different firmware it might be
@@ -84,7 +86,7 @@ Sidenote: The alternative way to flash is to download the firmware.
 (Must be on the latest Flysky firmware.) Turn it on while holding both
 trims moved to the center to see this menu below.
 
-![](Pictures/1000000000000753000009C44485EAE9BB923EBC.jpg)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/1000000000000753000009C44485EAE9BB923EBC.jpg)
 
 Plug in a USB cable it will map the SDcard drive to a computer. 
 
@@ -100,7 +102,7 @@ menu again.
 Use the left and right trim buttons to navigate. Right trim up and down
 will select items. Press the right trim down to select “Write Firmware”
 
-![](Pictures/1000000000000753000009C4B82F702AD6C08845.jpg)
+![](https://raw.githubusercontent.com/open-flysky/Flysky-OpenTX-Test-Branch/chevy/NV14-flysky/doc/Pictures/1000000000000753000009C4B82F702AD6C08845.jpg)
 
 Push and hold the right trim to flash.
 
