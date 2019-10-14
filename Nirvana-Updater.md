@@ -1,6 +1,6 @@
-|                                                            |                 |
-| ---------------------------------------------------------- | --------------- |
-| ![](Pictures/10000201000005DC000002BA26E48F2CBFCCB732.png) | Nirvana Updater |
+ |                 |
+ | --------------- |
+ | # Nirvana Updater |
 
 In order to update the Nirvana to the latest Flysky Firmware please
 download and run the NV14 Updater from the flyksky github
